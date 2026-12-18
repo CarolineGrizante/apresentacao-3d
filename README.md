@@ -1,15 +1,17 @@
-# 🧬 Apresentação Interativa 3D — TCC em Engenharia de Computação
+# Apresentação Interativa 3D — TCC em Engenharia de Computação
 
 > **Acesse a Apresentação Online:**  
 > 🔗 [https://carolinegrizante.github.io/apresentacao-3d/](https://carolinegrizante.github.io/apresentacao-3d/)
 
 ---
 
-## 📌 Sobre o Projeto
+## Sobre o Projeto
+⚠️ **Status do Projeto: Conceitual / Visão Geral Inicial**  
+> Esta apresentação contém a **análise inicial, proposta de arquitetura e apresentação** desenvolvida como base antes da fase de implementação completa. Ele serve como um guia (*blueprint*) detalhando a ideia central, o escopo e as funcionalidades planejadas.
 
-Apresentação web interativa em **3D (WebGL / Three.js)** desenvolvida para a defesa do Trabalho de Conclusão de Curso (TCC) do curso de **Engenharia de Computação**.
+> Apresentação web interativa em **3D (WebGL / Three.js)** desenvolvida para a defesa do Trabalho de Conclusão de Curso (TCC) do curso de **Engenharia de Computação**.
 
-### 🎓 Informações Acadêmicas
+### Informações Acadêmicas
 * **Título do Trabalho:** Uso de redes neurais convolucionais multimodais para estimativa da idade óssea e classificação do desvio de maturação esquelética pediátrica
 * **Autora:** Caroline da Silva Grizante (RA: 114105)
 * **Orientador:** Dr. Renato Luciano Cagnin
@@ -17,7 +19,7 @@ Apresentação web interativa em **3D (WebGL / Three.js)** desenvolvida para a d
 
 ---
 
-## 🎯 Resumo da Proposta
+## Resumo da Proposta
 
 * **Problema:** Triagem de atrasos ou avanços de crescimento na infância.
 * **Gargalo Atual:** Escassez de especialistas no SUS e alto custo de softwares proprietários.
@@ -25,7 +27,7 @@ Apresentação web interativa em **3D (WebGL / Three.js)** desenvolvida para a d
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
+## Tecnologias Utilizadas
 
 * **Three.js / WebGL:** Renderização e interatividade da cena 3D em tempo real.
 * **HTML5 / CSS3:** Interface responsiva com efeitos de vidro (*glassmorphism*) e transições de slides.
@@ -34,7 +36,7 @@ Apresentação web interativa em **3D (WebGL / Three.js)** desenvolvida para a d
 
 ---
 
-## 🚀 Como Executar Localmente
+## Como Executar Localmente
 
 1. Clone o repositório ou baixe os arquivos:
    ```bash
