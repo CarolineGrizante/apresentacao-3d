@@ -1,8 +1,8 @@
 <h1 align="center"> Apresentação Interativa 3D — TCC em Engenharia de Computação </h1>
 <p align="center">
-  Acesse a Apresentação Online:  
-   [https://carolinegrizante.github.io/apresentacao-3d/](https://carolinegrizante.github.io/apresentacao-3d/)
-</p>
+  
+> **Acesse a Apresentação Online:**  
+> 🔗 [https://carolinegrizante.github.io/apresentacao-3d/](https://carolinegrizante.github.io/apresentacao-3d/)
 
 
 ---
